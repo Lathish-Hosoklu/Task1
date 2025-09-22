@@ -1,0 +1,54 @@
+# Nmap 7.95 scan initiated Mon Sep 22 21:14:33 2025 as: /usr/lib/nmap/nmap --privileged -sS --top-ports 100 -oN fast_scan.txt 192.168.1.9X/24
+Nmap scan report for 192.168.1.9X
+Host is up (0.0048s latency).
+Not shown: 95 closed tcp ports (reset)
+PORT    STATE    SERVICE
+22/tcp  filtered ssh
+23/tcp  filtered telnet
+53/tcp  open     domain
+80/tcp  open     http
+443/tcp open     https
+MAC Address: 30:BD:13:02:93:38 (Unknown)
+
+Nmap scan report for realme-GT-6 (192.168.1.9X)
+Host is up (0.017s latency).
+All 100 scanned ports on realme-GT-6 (192.168.1.9X) are in ignored states.
+Not shown: 100 closed tcp ports (reset)
+MAC Address: 9E:89:7A:AB:B2:DD (Unknown)
+
+Nmap scan report for Infinix-NOTE-50X-5G (192.168.1.9X)
+Host is up (0.013s latency).
+All 100 scanned ports on Infinix-NOTE-50X-5G (192.168.1.9X) are in ignored states.
+Not shown: 100 closed tcp ports (reset)
+MAC Address: DE:DD:BE:87:A5:C4 (Unknown)
+
+Nmap scan report for realme-2 (192.168.1.9X)
+Host is up (0.022s latency).
+All 100 scanned ports on realme-2 (192.168.1.9X) are in ignored states.
+Not shown: 100 closed tcp ports (reset)
+MAC Address: 1C:42:7D:E8:77:07 (Guangdong Oppo Mobile Telecommunications)
+
+Nmap scan report for vivo-1901 (192.168.1.9X)
+Host is up (0.020s latency).
+All 100 scanned ports on vivo-1901 (192.168.1.9X) are in ignored states.
+Not shown: 100 closed tcp ports (reset)
+MAC Address: 2E:C8:C6:73:4C:34 (Unknown)
+
+Nmap scan report for Kishulathi (192.168.1.9X)
+Host is up (0.00027s latency).
+All 100 scanned ports on Kishulathi (192.168.1.9X) are in ignored states.
+Not shown: 100 filtered tcp ports (no-response)
+MAC Address: CC:47:40:37:53:97 (AzureWave Technology)
+
+Nmap scan report for IN-PF57R4FP (192.168.1.9X)
+Host is up (0.022s latency).
+All 100 scanned ports on IN-PF57R4FP (192.168.1.9X) are in ignored states.
+Not shown: 100 filtered tcp ports (no-response)
+MAC Address: 70:08:94:1C:5B:59 (Unknown)
+
+Nmap scan report for 192.168.1.9X
+Host is up (0.0000050s latency).
+All 100 scanned ports on 192.168.1.9X are in ignored states.
+Not shown: 100 closed tcp ports (reset)
+
+# Nmap done at Mon Sep 22 21:14:51 2025 -- 256 IP addresses (8 hosts up) scanned in 17.90 seconds
